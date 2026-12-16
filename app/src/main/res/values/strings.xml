@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BuildBox</string>
+    <string name="tagline">مشروعك يتحوّل APK من غير أندرويد ستوديو</string>
+
+    <string name="setup_title">اربط حسابك على GitHub</string>
+    <string name="setup_body">التطبيق بيبني المشروع على GitHub Actions في مستودع خاص بيك، وبعدها بينزّلك ملف APK. محتاج توكن من حسابك مرة واحدة بس.</string>
+    <string name="setup_steps">1) افتح github.com من الكمبيوتر، Settings ← Developer settings ← Personal access tokens ← Fine-grained tokens ← Generate new token.\n2) Repository access: Only select repositories، واختار apkforge-builds.\n3) Permissions: Contents = Read and write، و Actions = Read and write. الباقي No access.\n4) Generate token وانسخه على طول (بيبدأ بـ github_pat_).\n5) الصقه هنا واضغط تحقق واحفظ.</string>
+    <string name="token_hint">التوكن (github_pat_…)</string>
+    <string name="token_save">تحقق واحفظ</string>
+    <string name="token_checking">جاري التحقق…</string>
+    <string name="token_ok">تم الربط بنجاح</string>
+    <string name="token_bad">التوكن مش شغال، أو مش عنده صلاحية على المستودع apkforge-builds</string>
+    <string name="token_empty">الصق التوكن الأول</string>
+    <string name="change_token">تغيير التوكن</string>
+
+    <string name="pick_zip">اختار ملف ZIP للمشروع</string>
+    <string name="start_build">ابدأ البناء</string>
+    <string name="no_zip">اختار ملف ZIP الأول</string>
+    <string name="not_zip">الملف ده مش ZIP صالح</string>
+    <string name="too_big">الملف كبير أوي، الحد الأقصى %1$d ميجا</string>
+    <string name="uploading">جاري رفع المشروع… %1$d%%</string>
+    <string name="dispatching">جاري تشغيل البناء…</string>
+    <string name="upload_failed">فشل رفع المشروع، اتأكد من النت ومن صلاحية التوكن</string>
+
+    <string name="builds_title">عمليات البناء</string>
+    <string name="empty_title">مفيش عمليات بناء لسه</string>
+    <string name="empty_sub">اختار مشروع من فوق وابدأ أول بناء</string>
+    <string name="state_queued">في الانتظار</string>
+    <string name="state_running">جاري البناء</string>
+    <string name="state_success">تم</string>
+    <string name="state_failed">فشل</string>
+
+    <string name="build_title">البناء</string>
+    <string name="elapsed">الوقت</string>
+    <string name="log_title">آخر اللوج</string>
+    <string name="open_run">افتح صفحة البناء</string>
+    <string name="copy_run">نسخ رابط البناء</string>
+    <string name="copied">اتنسخ</string>
+    <string name="download_apk">تنزيل APK</string>
+    <string name="saving">جاري حفظ الملف…</string>
+    <string name="saved">اتحفظ على تليفونك</string>
+    <string name="save_failed">حصل خطأ أثناء الحفظ</string>
+    <string name="timeout_msg">البناء خد وقت أطول من المتوقع. افتح صفحة البناء تتابعه من GitHub.</string>
+    <string name="build_failed">البناء فشل</string>
+    <string name="retry">حاول تاني</string>
+    <string name="back">رجوع</string>
+    <string name="network_error">مشكلة في الاتصال بـGitHub</string>
+    <string name="project_label">المشروع</string>
+</resources>
