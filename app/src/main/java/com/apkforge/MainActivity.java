@@ -28,7 +28,8 @@ public class MainActivity extends ArActivity {
     private MaterialCardView setupCard, buildCard;
     private TextInputEditText tokenInput;
     private MaterialButton saveTokenBtn, pickZipBtn, startBuildBtn, settingsBtn;
-    private TextView zipName, emptyState;
+    private TextView zipName;
+    private View emptyState;
     private RecyclerView list;
     private View busy;
 
